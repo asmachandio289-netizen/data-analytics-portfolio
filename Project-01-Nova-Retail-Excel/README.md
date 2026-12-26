@@ -1,4 +1,4 @@
-Project-01-Nova-Retail-Excel/README.md
+
 # Project 01 — Nova Retail Sales Performance Analysis
 
 ## Overview
